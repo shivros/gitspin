@@ -1,0 +1,23 @@
+# Binaries
+bin/
+dist/
+
+# Build outputs
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binary
+*.test
+
+# Coverage
+*.out
+coverage.txt
+
+# IDE/editor
+.idea/
+.vscode/
+*.swp
+.DS_Store
